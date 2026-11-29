@@ -46,10 +46,28 @@ const soft = [
 
 const experience = [
   {
+    role: 'Functional Consultant - Graduate Program',
+    org: 'Mismar.ai',
+    meta: 'Full-time · Nov 2026 to present · Dubai, United Arab Emirates · On-site',
+    points: [],
+  },
+  {
+    role: 'Full-stack developer',
+    org: 'InSociety',
+    href: 'https://insociety.ae',
+    meta: 'Freelance · Web & mobile commerce',
+    points: [
+      'Built a shopping app, merchant dashboard and admin/support dashboards from one TypeScript codebase using React Native, Expo and Expo Router, with English and Arabic RTL support.',
+      'Used Supabase for authentication, PostgreSQL, row-level security and server-side Edge Functions.',
+      'Integrated Stripe payments, refunds and merchant payouts, alongside orders, delivery and returns.',
+      'Built mock and Supabase implementations of a shared API so the demo can run locally without a backend.',
+    ],
+  },
+  {
     role: 'Full-stack developer & system architect',
     org: 'TimiPays',
     href: 'https://timipays.com',
-    meta: 'Freelance · Jul 2026 to present · Sweden, remote',
+    meta: 'Freelance · Jul 2026 to Nov 2026 · Sweden, remote',
     points: [
       'Rebuilt and launched a "watch and earn" rewards platform for a Swedish client after inheriting a codebase that did not work.',
       'Wrote the backend from scratch (roles, session tracking, earnings engine, referrals, Stripe payouts) and connected it to the existing frontend.',
@@ -60,7 +78,7 @@ const experience = [
   },
   {
     role: 'Frontend developer',
-    org: 'Pium',
+    org: 'Piumai',
     href: 'https://piumai.com',
     meta: 'Freelance · Jan 2026 to Aug 2026 · Remote',
     points: [
@@ -68,111 +86,26 @@ const experience = [
       'Reworked the UI and UX from direct student feedback to make the platform easier to use and more accessible.',
     ],
   },
-  {
-    role: 'AI engineer intern',
-    org: 'Near East University AI and Robotics Institute',
-    meta: 'Internship · Jun 2025 to Jul 2025 · North Cyprus, remote',
-    points: ['Machine learning and natural language processing.'],
-  },
-  {
-    role: 'Frontend development intern',
-    org: 'Near East University AI and Robotics Institute',
-    meta: 'Internship · Jan 2025 to Feb 2025 · North Cyprus, hybrid',
-    points: ['20-day Next.js internship where I built an interactive calendar, a loading screen and a snapshot camera component.'],
-  },
 ]
 
-// freelance work, then the bigger AI builds, then research, then tools and experiments
 const projects = [
-  {
-    name: 'TimiPays',
-    note: 'Freelance · full-stack & system architect',
-    text: 'Watch-and-earn rewards platform. Backend written from scratch: earnings engine, referrals, Stripe payouts, admin dashboard and ad delivery.',
-    href: 'https://timipays.com',
-  },
-  {
-    name: 'Pium',
-    note: 'Freelance · frontend',
-    text: 'Study platform for medical students. Built the summary features: highlighting, live translation, key-concept visuals, terminology lists and tooltips.',
-    href: 'https://piumai.com',
-  },
-  {
-    name: 'Relay',
-    note: 'RAG · Flask + YOLO + OpenAI',
-    text: 'Voice-enabled RAG app for dental X-rays, documents, YouTube videos and a knowledge base. Answers cite their page, line or timestamp, and a YOLO model, picked by benchmarking 7 candidates on 194 X-rays (F1 0.93 on fillings), marks findings on the image.',
-    href: `${GITHUB}/relay`,
-  },
   {
     name: 'Leyla',
     note: 'Open source · FastAPI + OpenAI + CLIP',
-    text: 'Flower shop assistant with a web dashboard, customer chat simulator and optional WhatsApp integration. Handles multilingual orders, baskets, quotes and receipts, generates order PDFs, and matches customer photos to products with a local CLIP index.',
-    href: `${GITHUB}/leyla`,
+    text: 'Agentic WhatsApp and web-chat assistant for a flower shop. A tool-calling LLM takes orders in several languages, a CLIP model matches customer photos to products, and a built-in CRM and dashboard let staff approve and manage orders.',
+    href: `${GITHUB}/Leyla`,
   },
   {
     name: 'Prof Dux Mini',
     note: 'Senior project II · LangGraph + Twilio',
-    text: 'Voice AI agent for university staff. Call it from the browser and it looks up students in Google Sheets, finds course files in Drive, emails students through Gmail, reads your calendar and creates Meet links.',
+    text: 'Voice-driven AI teaching assistant for university staff. Sign in with Google and call it from the browser to look up students, find course files, send emails, check your calendar and create Google Meet links in your own Google Workspace.',
     href: `${GITHUB}/profduxmini`,
   },
   {
-    name: 'SolinDocs',
-    note: 'Senior project I',
-    text: 'AI-powered mobile app for university life. MERN and React Native, with a live timetable, event calendar and LLM document parsing.',
-    href: `${GITHUB}/solin`,
-  },
-  {
-    name: 'Satellite change detection',
-    note: 'MSc · computer vision',
-    text: 'Per-pixel change masks from before and after satellite images. Benchmarked a lightweight CNN against U-Net, Siamese U-Net and MobileNetV2: about 13x smaller and 2x faster, also tested on the 2023 Türkiye earthquake.',
-    href: `${GITHUB}/lightweight-cnn-change-detection`,
-  },
-  {
-    name: 'Customer segmentation',
-    note: 'MSc · self-organizing maps',
-    text: 'Segments mall customers with a 10×10 self-organizing map and compares the result against a K-Means baseline.',
-    href: `${GITHUB}/som-customer-segmentation`,
-  },
-  {
-    name: 'GitReview',
-    note: 'LLM code review',
-    text: 'Scores code for readability, maintainability, performance and overall quality, from uploaded files or a whole GitHub repository, with feedback on what to improve.',
-    href: `${GITHUB}/git-review`,
-  },
-  {
-    name: 'Unit-testing framework',
-    note: 'Python',
-    text: 'A lightweight, extensible Python test framework with custom assertions, decorators, a test runner and LLM-powered debugging.',
-    href: `${GITHUB}/unit-testing`,
-  },
-  {
-    name: 'Bolt.py',
-    note: 'Chrome extension',
-    text: 'AI Gmail responder for the NEU Registration Office that classifies incoming email and drafts replies.',
-    href: `${GITHUB}/bolt`,
-  },
-  {
-    name: 'Charti',
-    note: 'Gemini + React Flow',
-    text: 'Turns text or code into diagrams, with dark mode and PNG export.',
-    href: `${GITHUB}/charti`,
-  },
-  {
-    name: 'Spendless',
-    note: 'Gemini',
-    text: 'Builds shopping and meal plans that fit a budget, or estimates what an existing plan will cost.',
-    href: `${GITHUB}/spendless`,
-  },
-  {
-    name: 'Paradise Nursery',
-    note: 'IBM React course',
-    text: 'A small e-commerce store with a Redux cart, submitted and accepted in the IBM React.js course.',
-    href: `${GITHUB}/Paradise-Nursery`,
-  },
-  {
-    name: 'Arduino RGB strip',
-    note: 'C + Tinkercad',
-    text: 'An Arduino LED strip with two light animations, written in C and simulated in Tinkercad.',
-    href: 'https://www.tinkercad.com/things/1pRDMiVGglL-project',
+    name: 'Relay',
+    note: 'RAG · Flask + YOLO + OpenAI',
+    text: 'Voice-enabled RAG app for dental X-rays, PDF/DOCX/TXT documents, YouTube videos and a knowledge base, with page, line and timestamp citations. Benchmarked 7 YOLO candidates on 194 unseen X-rays (F1 0.93 on fillings). Labels vision, web-search and general-knowledge fallbacks; includes per-IP rate limiting, end-to-end tests and Docker deployment.',
+    href: `${GITHUB}/relay`,
   },
 ]
 
@@ -490,7 +423,7 @@ export default function App() {
           <div className="track">
             <div className="track-intro">
               <GlowText>Projects</GlowText>
-              <p>Freelance work first, then AI builds and research, then smaller tools and experiments.</p>
+              <p>Selected AI projects: multilingual ordering, voice agents and retrieval with source citations.</p>
             </div>
             {projects.map((p, i) => (
               <a className="card" href={p.href} target="_blank" rel="noopener noreferrer" key={p.name} style={{ '--h': ((i * 7) % 24) - 12 }}>

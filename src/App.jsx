@@ -86,9 +86,45 @@ const experience = [
       'Reworked the UI and UX from direct student feedback to make the platform easier to use and more accessible.',
     ],
   },
+  {
+    role: 'AI engineer intern',
+    org: 'Near East University AI and Robotics Institute',
+    meta: 'Internship · Jun 2025 to Jul 2025 · North Cyprus, remote',
+    points: ['Machine learning and natural language processing.'],
+  },
+  {
+    role: 'Frontend development intern',
+    org: 'Near East University AI and Robotics Institute',
+    meta: 'Internship · Jan 2025 to Feb 2025 · North Cyprus, hybrid',
+    points: ['20-day Next.js internship where I built an interactive calendar, a loading screen and a snapshot camera component.'],
+  },
 ]
 
 const projects = [
+  {
+    name: 'InSociety',
+    note: 'Freelance · React Native + Expo + Supabase',
+    text: 'Shopping app, merchant dashboard and admin/support dashboards sharing one TypeScript codebase across iOS, Android and web. English and Arabic RTL support, Supabase authentication and row-level security, and Stripe payments, refunds and merchant payouts. Includes orders, delivery, returns and a local demo with a mock API.',
+    href: 'https://insociety.ae',
+  },
+  {
+    name: 'TimiPays',
+    note: 'Freelance · full-stack & system architect',
+    text: 'Watch-and-earn rewards platform. Backend written from scratch: earnings engine, referrals, Stripe payouts, admin dashboard and ad delivery.',
+    href: 'https://timipays.com',
+  },
+  {
+    name: 'Piumai',
+    note: 'Freelance · frontend',
+    text: 'Study platform for medical students. Built the summary features: highlighting, live translation, key-concept visuals, terminology lists and tooltips.',
+    href: 'https://piumai.com',
+  },
+  {
+    name: 'Relay',
+    note: 'RAG · Flask + YOLO + OpenAI',
+    text: 'Voice-enabled RAG app for dental X-rays, PDF/DOCX/TXT documents, YouTube videos and a knowledge base, with page, line and timestamp citations. Benchmarked 7 YOLO candidates on 194 unseen X-rays (F1 0.93 on fillings). Labels vision, web-search and general-knowledge fallbacks; includes per-IP rate limiting, end-to-end tests and Docker deployment.',
+    href: `${GITHUB}/relay`,
+  },
   {
     name: 'Leyla',
     note: 'Open source · FastAPI + OpenAI + CLIP',
@@ -102,10 +138,64 @@ const projects = [
     href: `${GITHUB}/profduxmini`,
   },
   {
-    name: 'Relay',
-    note: 'RAG · Flask + YOLO + OpenAI',
-    text: 'Voice-enabled RAG app for dental X-rays, PDF/DOCX/TXT documents, YouTube videos and a knowledge base, with page, line and timestamp citations. Benchmarked 7 YOLO candidates on 194 unseen X-rays (F1 0.93 on fillings). Labels vision, web-search and general-knowledge fallbacks; includes per-IP rate limiting, end-to-end tests and Docker deployment.',
-    href: `${GITHUB}/relay`,
+    name: 'SolinDocs',
+    note: 'Senior project I',
+    text: 'AI-powered mobile app for university life. MERN and React Native, with a live timetable, event calendar and LLM document parsing.',
+    href: `${GITHUB}/solin`,
+  },
+  {
+    name: 'Satellite change detection',
+    note: 'MSc · computer vision',
+    text: 'Per-pixel change masks from before and after satellite images. Benchmarked a lightweight CNN against U-Net, Siamese U-Net and MobileNetV2: about 13x smaller and 2x faster, also tested on the 2023 Türkiye earthquake.',
+    href: `${GITHUB}/lightweight-cnn-change-detection`,
+  },
+  {
+    name: 'Customer segmentation',
+    note: 'MSc · self-organizing maps',
+    text: 'Segments mall customers with a 10×10 self-organizing map and compares the result against a K-Means baseline.',
+    href: `${GITHUB}/som-customer-segmentation`,
+  },
+  {
+    name: 'GitReview',
+    note: 'LLM code review',
+    text: 'Scores code for readability, maintainability, performance and overall quality, from uploaded files or a whole GitHub repository, with feedback on what to improve.',
+    href: `${GITHUB}/git-review`,
+  },
+  {
+    name: 'Unit-testing framework',
+    note: 'Python',
+    text: 'A lightweight, extensible Python test framework with custom assertions, decorators, a test runner and LLM-powered debugging.',
+    href: `${GITHUB}/unit-testing`,
+  },
+  {
+    name: 'Bolt.py',
+    note: 'Chrome extension',
+    text: 'AI Gmail responder for the NEU Registration Office that classifies incoming email and drafts replies.',
+    href: `${GITHUB}/bolt`,
+  },
+  {
+    name: 'Charti',
+    note: 'Gemini + React Flow',
+    text: 'Turns text or code into diagrams, with dark mode and PNG export.',
+    href: `${GITHUB}/charti`,
+  },
+  {
+    name: 'Spendless',
+    note: 'Gemini',
+    text: 'Builds shopping and meal plans that fit a budget, or estimates what an existing plan will cost.',
+    href: `${GITHUB}/spendless`,
+  },
+  {
+    name: 'Paradise Nursery',
+    note: 'IBM React course',
+    text: 'A small e-commerce store with a Redux cart, submitted and accepted in the IBM React.js course.',
+    href: `${GITHUB}/Paradise-Nursery`,
+  },
+  {
+    name: 'Arduino RGB strip',
+    note: 'C + Tinkercad',
+    text: 'An Arduino LED strip with two light animations, written in C and simulated in Tinkercad.',
+    href: 'https://www.tinkercad.com/things/1pRDMiVGglL-project',
   },
 ]
 
@@ -423,7 +513,7 @@ export default function App() {
           <div className="track">
             <div className="track-intro">
               <GlowText>Projects</GlowText>
-              <p>Selected AI projects: multilingual ordering, voice agents and retrieval with source citations.</p>
+              <p>Freelance work first, then AI builds and research, then smaller tools and experiments.</p>
             </div>
             {projects.map((p, i) => (
               <a className="card" href={p.href} target="_blank" rel="noopener noreferrer" key={p.name} style={{ '--h': ((i * 7) % 24) - 12 }}>
@@ -452,7 +542,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <span>© 2026 Hasan Shkoukani</span>
+        <span>© 2027 Hasan Shkoukani</span>
         <a href={GITHUB} target="_blank" rel="noopener noreferrer">
           GitHub
         </a>

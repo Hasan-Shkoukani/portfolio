@@ -11,4 +11,17 @@
 
   --pixel: 'VT323', monospace;
   --body: 'Geist', system-ui, sans-serif;
+
+  animation: accent-cycle 10s steps(1, end) infinite;
+}
+
+@keyframes accent-cycle {
+  0% {
+    --deep: #d51b35;
+    --cyan: #ff9aa8;
+  }
+  30%, 100% {
+    --deep: #0a1aff;
+    --cyan: #7ff6ff;
+  }
 }

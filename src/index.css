@@ -99,7 +99,6 @@ a {
     repeating-linear-gradient(90deg, rgb(0 0 0 / 0.28) 0 1px, transparent 1px 3px),
     repeating-linear-gradient(0deg, rgb(0 0 0 / 0.14) 0 1px, transparent 1px 3px),
     repeating-linear-gradient(transparent 0 2px, rgb(0 0 0 / 0.12) 2px 4px);
-  animation: flicker 5s steps(1) infinite;
 }
 
 /* faint bright band rolling down: the scanline drift */
@@ -114,17 +113,6 @@ a {
 @keyframes roll {
   from { transform: translateY(-35vh); }
   to { transform: translateY(100vh); }
-}
-
-/* the overlay thins for a frame, so the screen pulses brighter */
-@keyframes flicker {
-  0%, 100% { opacity: 1; }
-  6% { opacity: 0.85; }
-  7% { opacity: 1; }
-  41% { opacity: 0.9; }
-  43% { opacity: 1; }
-  77% { opacity: 0.8; }
-  78% { opacity: 1; }
 }
 
 .glow {
@@ -342,7 +330,7 @@ a {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), #4d6bff, transparent 60%);
+  background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--cyan), transparent 60%);
   opacity: 0;
   transition: opacity 0.4s;
 }

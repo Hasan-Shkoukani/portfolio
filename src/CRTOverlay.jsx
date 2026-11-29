@@ -1,4 +1,4 @@
-// Fixed screen-glass layer: soft edges, LED grid, rolling scanlines, vignette, flicker.
+// Fixed screen-glass layer: soft edges, LED grid, rolling scanlines, vignette.
 export default function CRTOverlay() {
   return (
     <div className="crt" aria-hidden="true">

@@ -24,6 +24,14 @@
 
 html {
   background: var(--bg);
+  /* Tint the final composite so canvas, images and CSS share the same palette. */
+  animation: palette-cycle 9.9s linear infinite;
+}
+
+@keyframes palette-cycle {
+  0%, 100% { filter: grayscale(1) sepia(1) saturate(4) hue-rotate(180deg); }
+  33.333333% { filter: grayscale(1) sepia(1) saturate(4) hue-rotate(240deg); }
+  66.666667% { filter: grayscale(1) sepia(1) saturate(4) hue-rotate(300deg); }
 }
 
 body {

@@ -122,8 +122,14 @@ const projects = [
   {
     name: 'Relay',
     note: 'RAG · Flask + YOLO + OpenAI',
-    text: 'Voice-enabled RAG app for dental X-rays, PDF/DOCX/TXT documents, YouTube videos and a knowledge base, with page, line and timestamp citations. Benchmarked 7 YOLO candidates on 194 unseen X-rays (F1 0.93 on fillings). Labels vision, web-search and general-knowledge fallbacks; includes per-IP rate limiting, end-to-end tests and Docker deployment.',
+    text: 'Ask questions by typing or voice about dental X-rays, PDF/DOCX/TXT files, YouTube videos and a built-in knowledge base, with page, line and timestamp citations. Runs its own YOLO26m dental detector trained from scratch (mean F1 0.864 on 73 held-out X-rays, 0.97 on fillings, versus 0.620 for the pretrained model it replaced). Falls back to GPT vision, web search and labelled general knowledge; includes rate limiting, tests and Docker.',
     href: `${GITHUB}/relay`,
+  },
+  {
+    name: 'Text similarity vs. LLM judges',
+    note: 'Research · Python + BERT + OpenAI',
+    text: 'Compares TF-IDF, Word2Vec, BERT, Sentence-BERT, a GPT zero-shot judge and human raters on 300 PAN-PC-11 text pairs (plagiarized, paraphrased, unrelated). Includes reproducible pipeline code, McNemar tests and a static web page to try the LLM judge on your own pairs.',
+    href: `${GITHUB}/text-similarity-plagiarism-detection`,
   },
   {
     name: 'Leyla',

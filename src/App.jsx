@@ -104,13 +104,13 @@ const projects = [
   {
     name: 'InSociety',
     note: 'Freelance · React Native + Expo + Supabase',
-    text: 'Shopping app, merchant dashboard and admin/support dashboards sharing one TypeScript codebase across iOS, Android and web. English and Arabic RTL support, Supabase authentication and row-level security, and Stripe payments, refunds and merchant payouts. Includes orders, delivery, returns and a local demo with a mock API.',
+    text: 'Social-commerce marketplace for UAE boutiques with shoppable videos, a follow feed and one-tap checkout, delivering across all seven emirates. Shopping app, merchant dashboard and admin/support dashboards share one TypeScript codebase across iOS, Android and web. English and Arabic RTL support, Supabase authentication and row-level security, and Stripe payments, refunds and merchant payouts. Includes orders, delivery, returns and a local demo with a mock API.',
     href: 'https://insociety.ae',
   },
   {
     name: 'TimiPays',
     note: 'Freelance · full-stack & system architect',
-    text: 'Watch-and-earn rewards platform. Backend written from scratch: earnings engine, referrals, Stripe payouts, admin dashboard and ad delivery.',
+    text: 'Curated video streams for focus and calm, playable in Picture-in-Picture, where viewers earn rewards as they watch. Backend written from scratch: earnings engine, referrals, Stripe payouts, admin dashboard and ad delivery.',
     href: 'https://timipays.com',
   },
   {
@@ -124,6 +124,12 @@ const projects = [
     note: 'RAG · Flask + YOLO + OpenAI',
     text: 'Ask questions by typing or voice about dental X-rays, PDF/DOCX/TXT files, YouTube videos and a built-in knowledge base, with page, line and timestamp citations. Runs its own YOLO26m dental detector trained from scratch (mean F1 0.864 on 73 held-out X-rays, 0.97 on fillings, versus 0.620 for the pretrained model it replaced). Falls back to GPT vision, web search and labelled general knowledge; includes rate limiting, tests and Docker.',
     href: `${GITHUB}/relay`,
+  },
+  {
+    name: 'NetBERT-URL',
+    note: 'Research · DistilBERT + network metadata',
+    text: 'Phishing domain detection that fine-tunes DistilBERT on the domain string and fuses it with passive DNS, RDAP/WHOIS and TLS features through an availability-aware gate, so it still returns a verdict when lookups fail. Evaluated on 205,059 domains with a time-ordered, domain-disjoint split (F1 89.8% at 0.42% FPR); ablations show the network metadata drives most of the gain.',
+    href: `${GITHUB}/NetBERT-URL-Phishing-Detection`,
   },
   {
     name: 'Text similarity vs. LLM judges',

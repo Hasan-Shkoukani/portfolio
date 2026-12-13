@@ -186,12 +186,6 @@ const projects = [
     href: `${GITHUB}/bolt`,
   },
   {
-    name: 'Charti',
-    note: 'Gemini + React Flow',
-    text: 'Turns text or code into diagrams, with dark mode and PNG export.',
-    href: `${GITHUB}/charti`,
-  },
-  {
     name: 'Spendless',
     note: 'Gemini',
     text: 'Builds shopping and meal plans that fit a budget, or estimates what an existing plan will cost.',
